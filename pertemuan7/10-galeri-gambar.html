@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>10 - Galeri Gambar - Sebelum</title>
+
+    <style>
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .img-box {
+            aspect-ratio: 1/1;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+
+        .img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(100%);
+            transition: all 0.3s ease;
+        }
+
+        .img-box img:hover {
+            filter: grayscale(0);
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <!-- 
+    INSTRUKSI PENGERJAAN:
+    1. Ubah class ".gallery" menjadi CSS Grid (grid-template-columns: repeat(auto-fill, minmax(200px, 1fr))) dan beri gap.
+    2. Pada elemen pembungkus gambar (.img-box), berikan properti aspect-ratio: 1/1 (agar selalu kotak), overflow: hidden, dan border-radius.
+    3. Pada <img>, atur width: 100%, height: 100%, object-fit: cover agar gambar memenuhi kotak tanpa distorsi.
+    4. Tambahkan filter: grayscale(100%) pada gambar agar berwarna hitam putih secara default, dan tambahkan efek transition.
+    5. Saat di hover (img:hover), ubah filter menjadi grayscale(0) dan gunakan transform: scale(1.1) agar gambar membesar sedikit saat ditunjuk.
+    -->
+    <div class="gallery">
+        <div class="img-box"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=300" alt="Pemandangan 1"></div>
+        <div class="img-box"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=300" alt="Pemandangan 2"></div>
+        <div class="img-box"><img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=300" alt="Pemandangan 3"></div>
+        <div class="img-box"><img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=300" alt="Pemandangan 4"></div>
+        <div class="img-box"><img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=300" alt="Pemandangan 5"></div>
+        <div class="img-box"><img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=300" alt="Pemandangan 6"></div>
+    </div>
+</body>
+</html>

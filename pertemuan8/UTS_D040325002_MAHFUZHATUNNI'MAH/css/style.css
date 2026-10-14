@@ -1,0 +1,486 @@
+/* ===== LOGIN ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f602;
+    font-family: Arial, sans-serif;
+}
+
+.login-box {
+    width: 350px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.login-box h1 {
+    text-align: center;
+    font-size: 24px;
+    color: #333;
+}
+
+.login-box p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.login-box label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    background-color: #0d6e02;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.login-box button:hover {
+    background-color: #0b5ed7;
+}
+
+/* Paksa border kotak login menjadi biru */
+.login-box {
+    border: 3px solid #0000ff !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Paksa border kolom input menjadi biru */
+.login-box input {
+    border: 2px solid #0000ff !important;
+}
+
+
+
+
+
+/* ===== DASHBOARD ===== */
+
+.dashboard-page {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: stretch;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    min-height: 100vh;
+    padding: 25px 15px;
+    background-color: #212502;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.sidebar h2 {
+    margin: 0 0 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #495057;
+    font-size: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar nav a {
+    display: block;
+    padding: 12px;
+    color: #ffffff;
+    text-decoration: none;
+    border: 1px solid #495057;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.sidebar nav a:hover {
+    background-color: #343a40;
+    border-color: #0d6efd;
+}
+
+.sidebar nav a:first-child {
+    background-color: #212502;
+    border-color: #343a40;
+}
+
+/* Logout di bagian bawah sidebar */
+.sidebar .logout {
+    display: block;
+    margin-top: auto;
+    padding: 12px;
+    text-align: center;
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #212502;
+    border: 1px solid #212502;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.sidebar .logout:hover {
+    background-color: #0d6efd;
+}
+
+/* Konten utama */
+.dashboard-content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+    box-sizing: border-box;
+}
+
+.dashboard-content h1 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #212529;
+    font-size: 28px;
+}
+
+.dashboard-content > p {
+    margin-bottom: 30px;
+    color: #495057;
+    font-size: 16px;
+}
+
+/* Dua card sejajar horizontal */
+.summary-cards {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 20px;
+    width: 100%;
+}
+
+.summary-card {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 25px;
+    box-sizing: border-box;
+    background-color: #212502;
+    border: 2px solid #0d6efd;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.summary-card p {
+    margin: 0 0 18px;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.summary-card h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+/* Tampilan layar kecil */
+@media (max-width: 700px) {
+    .dashboard-page {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+    }
+
+    .sidebar .logout {
+        margin-top: 25px;
+    }
+
+    .dashboard-content {
+        padding: 20px;
+    }
+
+    .summary-cards {
+        flex-direction: column;
+    }
+}
+
+
+
+
+/* ===== JURNAL UMUM ===== */
+.jurnal-page {
+    margin: 0;
+    padding: 30px;
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+.jurnal-content {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.jurnal-content h1 {
+    margin-top: 0;
+    margin-bottom: 30px;
+    color: #212529;
+    font-size: 26px;
+}
+
+.jurnal-form .form-row {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.jurnal-form .form-row > label {
+    width: 150px;
+    flex-shrink: 0;
+    padding-top: 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+.jurnal-form input[type="text"],
+.jurnal-form input[type="date"],
+.jurnal-form input[type="number"],
+.jurnal-form textarea,
+.jurnal-form select {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #8dbbea;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.jurnal-form textarea {
+    resize: vertical;
+}
+
+.jurnal-form .radio-group {
+    display: flex;
+    gap: 25px;
+    padding-top: 10px;
+}
+
+.jurnal-form .radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+}
+
+.form-actions {
+    margin-left: 150px;
+    display: flex;
+    gap: 10px;
+}
+
+.form-actions button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #0d6efd;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.form-actions button:hover {
+    background-color: #0b5ed7;
+}
+
+.form-actions .reset-button {
+    background-color: #6c757d;
+}
+
+.form-actions .reset-button:hover {
+    background-color: #565e64;
+}
+
+@media (max-width: 600px) {
+    .jurnal-page {
+        padding: 15px;
+    }
+
+    .jurnal-content {
+        padding: 20px;
+    }
+
+    .jurnal-form .form-row {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .jurnal-form .form-row > label {
+        width: 100%;
+    }
+
+    .jurnal-form input[type="date"],
+    .jurnal-form input[type="number"],
+    .jurnal-form textarea,
+    .jurnal-form select {
+        width: 100%;
+    }
+
+    .form-actions {
+        margin-left: 0;
+    }
+}
+/* Mengubah warna teks kolom Tanggal dan Nama Akun */
+.jurnal-form input[type="date"],
+.jurnal-form select {
+    color: #999999;
+}
+
+
+
+/* ===== LABA RUGI ===== */
+
+.laba-rugi-page {
+    margin: 0;
+    padding: 30px;
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.laporan-container {
+    width: 100%;
+    max-width: 1100px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.laporan-container h1,
+.laporan-container h3,
+.laporan-container .periode {
+    text-align: center;
+}
+
+.laporan-container h1 {
+    margin-bottom: 10px;
+}
+
+.laporan-container h3 {
+    margin: 0;
+}
+
+.laporan-container .periode {
+    margin-bottom: 25px;
+    color: #777;
+}
+
+/* TABEL MELEBAR PENUH */
+.tabel-laba-rugi {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+/* HEADER ABU-ABU GELAP */
+.tabel-laba-rugi th {
+    background-color: #555555;
+    color: #ffffff;
+    padding: 14px;
+    border: 1px solid #444444;
+    text-align: left;
+}
+
+/* ISI TABEL */
+.tabel-laba-rugi td {
+    padding: 14px;
+    border: 1px solid #dddddd;
+}
+
+/* ZEBRA STRIPING */
+.tabel-laba-rugi tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+.tabel-laba-rugi tbody tr:nth-child(even) {
+    background-color: #eeeeee;
+}
+
+/* KOLOM NOMINAL RATA KANAN */
+.tabel-laba-rugi .nominal {
+    text-align: right;
+}
+
+/* BARIS TERAKHIR: TOTAL LABA BERSIH */
+.tabel-laba-rugi tbody tr:last-child {
+    font-weight: bold;
+    background-color: #d9d9d9;
+}
+
+.tombol-kembali {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 16px;
+    background-color: #0d6efd;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.tombol-kembali:hover {
+    background-color: #0b5ed7;
+}
+
+@media (max-width: 600px) {
+    .laba-rugi-page {
+        padding: 10px;
+    }
+
+    .laporan-container {
+        padding: 15px;
+    }
+
+    .tabel-laba-rugi th,
+    .tabel-laba-rugi td {
+        padding: 8px;
+        overflow-wrap: anywhere;
+    }
+}

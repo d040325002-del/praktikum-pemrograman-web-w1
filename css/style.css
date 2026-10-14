@@ -1,0 +1,210 @@
+
+/* ===== RESET DASAR ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    padding: 50px 20px;
+    color: #344563;
+
+    background: linear-gradient(
+        135deg,
+        #dff4ff 0%,
+        #fce7f3 50%,
+        #e8e7ff 100%
+    );
+}
+
+/* ===== JUDUL UTAMA ===== */
+h1 {
+    text-align: center;
+    font-size: clamp(30px, 5vw, 45px);
+    font-weight: 800;
+    margin-bottom: 40px;
+    color: #5271a8;
+    letter-spacing: 1px;
+    text-shadow: 2px 3px 8px rgba(100, 120, 180, 0.15);
+}
+
+h1::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 5px;
+    margin: 15px auto 0;
+    border-radius: 10px;
+    background: linear-gradient(
+        90deg,
+        #83d8f8,
+        #f4a8d4
+    );
+}
+
+/* ===== KONTEN UTAMA ===== */
+body > ol {
+    list-style: none;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 25px;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(111, 133, 180, 0.15);
+    backdrop-filter: blur(10px);
+}
+
+/* ===== KARTU PERTEMUAN ===== */
+body > ol > li {
+    min-width: 0;
+    list-style: none;
+}
+
+body > ol > li > a {
+    display: flex;
+    align-items: center;
+    min-height: 65px;
+    padding: 18px 20px;
+
+    color: #536b99;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #f0f8ff
+    );
+
+    border: 1px solid #dcecff;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(112, 151, 202, 0.08);
+
+    transition: all 0.25s ease;
+}
+
+/* Nomor pertemuan */
+body > ol > li > a::before {
+    content: "✦";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 34px;
+    height: 34px;
+    margin-right: 12px;
+
+    color: #ffffff;
+    background: linear-gradient(
+        135deg,
+        #82d5f5,
+        #c2b5ff
+    );
+    border-radius: 11px;
+}
+
+/* Efek saat kursor diarahkan */
+body > ol > li > a:hover {
+    transform: translateY(-4px);
+    color: #b14d91;
+
+    background: linear-gradient(
+        135deg,
+        #e7f7ff,
+        #ffe8f5
+    );
+
+    border-color: #f3b9df;
+    box-shadow: 0 10px 22px rgba(210, 143, 193, 0.2);
+}
+
+/* ===== SUBMENU TOPIK ===== */
+body > ol > ul {
+    grid-column: 1 / -1;
+    list-style: none;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+
+    padding: 15px;
+    margin: -5px 0 10px;
+
+    background: linear-gradient(
+        135deg,
+        #e8f7ff,
+        #fff0f8
+    );
+
+    border: 1px solid #e5dafa;
+    border-radius: 18px;
+}
+
+/* Link submenu */
+body > ol > ul > li {
+    list-style: none;
+    min-width: 0;
+}
+
+body > ol > ul > li > a {
+    display: block;
+    padding: 12px 14px;
+
+    color: #697ca4;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid #e8e9f8;
+    border-radius: 11px;
+
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+body > ol > ul > li > a::before {
+    content: "♡ ";
+    color: #e78cbd;
+    font-weight: bold;
+}
+
+body > ol > ul > li > a:hover {
+    color: #a34e8d;
+    background: #ffffff;
+    border-color: #eab8db;
+    transform: translateX(4px);
+}
+
+/* ===== RESPONSIVE HP ===== */
+@media (max-width: 600px) {
+    body {
+        padding: 30px 12px;
+    }
+
+    h1 {
+        margin-bottom: 25px;
+    }
+
+    body > ol {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    body > ol > ul {
+        grid-template-columns: 1fr;
+    }
+
+    body > ol > li > a {
+        min-height: 58px;
+    }
+}

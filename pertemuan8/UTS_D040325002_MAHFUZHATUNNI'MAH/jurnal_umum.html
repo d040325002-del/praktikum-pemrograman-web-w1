@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jurnal Umum - PT Prima Akuntindo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="jurnal-page">
+
+    <main class="jurnal-content">
+        <h1>FORM INPUT JURNAL UMUM</h1>
+
+        <form class="jurnal-form">
+            <div class="form-row">
+                <label for="tanggal">Tanggal Transaksi</label>
+                <input type="date" id="tanggal" name="tanggal" required>
+            </div>
+            
+            
+            <div class="form-row">
+                <label for="no_bukti">No. Bukti</label>
+                <input type="text" id="no_bukti" name="no_bukti"
+                    placeholder="Masukkan nomor bukti" required>
+            </div>
+
+
+
+            <div class="form-row">
+                <label for="keterangan">Keterangan</label>
+                <textarea id="keterangan" name="keterangan"
+                    rows="3" required></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="akun">Nama Akun</label>
+                <select id="akun" name="akun" required>
+                    <option value="">-- Pilih Nama Akun --</option>
+                    <option value="Kas">Kas</option>
+                    <option value="Piutang">Piutang</option>
+                    <option value="Modal">Modal</option>
+                    <option value="Pendapatan">Pendapatan</option>
+                    <option value="Beban">Beban</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label>Posisi Saldo</label>
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="posisi" value="Debit" required>
+                        Debit
+                    </label>
+                    <label>
+                        <input type="radio" name="posisi" value="Kredit">
+                        Kredit
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="nominal">Nominal (Rp)</label>
+                <input type="number" id="nominal" name="nominal"
+                    min="0" step="1" placeholder="Masukkan nominal" required>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit">SIMPAN TRANSAKSI</button>
+                <button type="reset" class="reset-button">BATAL</button>
+            </div>
+        </form>
+    </main>
+
+</body>
+</html>
